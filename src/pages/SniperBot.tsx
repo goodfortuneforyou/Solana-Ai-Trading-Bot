@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Crosshair, Timer, DollarSign, Percent, AlertTriangle, ChevronDown, ChevronUp, Zap, Info } from 'lucide-react';
+
 import ActivityLog from '../components/ActivityLog';
 
 const SniperBot: React.FC = () => {
